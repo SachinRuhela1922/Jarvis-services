@@ -16,9 +16,9 @@ const Navbar = () => {
   }, []);
 
   const navItems = [
-    { name: "Home", href: "https://example.com/features" },
-    { name: "Services", href: "https://example.com/pricing" },
-    { name: "Explore", href: "https://example.com/contact" },
+    { name: "Home", href: "https://jarvis-home-five.vercel.app/" },
+    { name: "Services", href: "https://jarvis-services.vercel.app/" },
+    { name: "Explore", href: "https://jarvis-edith.vercel.app/" },
   ];
 
   // Redirect function
